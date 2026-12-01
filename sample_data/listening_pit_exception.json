@@ -1,0 +1,62 @@
+{
+  "impressions": [
+    {
+      "id": "I-01",
+      "listener": "lan",
+      "book": "A-80",
+      "at": 20
+    },
+    {
+      "id": "I-02",
+      "listener": "lin",
+      "book": "A-80",
+      "at": 25
+    },
+    {
+      "id": "I-03",
+      "listener": "lan",
+      "book": "M-19",
+      "at": 45
+    }
+  ],
+  "playheads": [
+    {
+      "listener": "lan",
+      "book": "A-80",
+      "event": 12,
+      "known": 13,
+      "seconds": 70
+    },
+    {
+      "listener": "lan",
+      "book": "A-80",
+      "event": 19,
+      "known": 22,
+      "seconds": 140
+    },
+    {
+      "listener": "lin",
+      "book": "A-80",
+      "event": 24,
+      "known": 24,
+      "seconds": 90
+    }
+  ],
+  "resumes": [
+    {
+      "listener": "lan",
+      "book": "A-80",
+      "at": 22
+    },
+    {
+      "listener": "lin",
+      "book": "A-80",
+      "at": 35
+    }
+  ],
+  "as_of": 26,
+  "window": 8,
+  "split_salt": "training-2026w48",
+  "required_mature": 2,
+  "feature_version": "resume-v5"
+}
